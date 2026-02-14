@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { background: #0f0f0f; color: #fff; }
+
+.feed-snap {
+  scroll-snap-type: y mandatory;
+}
+
+.feed-snap > * {
+  scroll-snap-align: start;
+}
